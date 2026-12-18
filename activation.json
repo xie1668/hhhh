@@ -58,5 +58,11 @@
           "先行订购": "https://world.nol.com/zh-CN/ticket/products/26016904",
           "倒计时": "https://tickets.interpark.com/gates/zh/global/26016904?placeCode=26001485&bizCode=10965&ps=" },
       "max_instances": 15
+    },
+   "jin": {
+       "urls": { "普通": "https://world.nol.com/en/ticket/products/26017787", 
+          "先行订购": "https://world.nol.com/en/ticket/products/26017787",
+          "倒计时": "https://tickets.interpark.com/gates/en/global/26017787?placeCode=26000475&bizCode=10965&ps=" },
+      "max_instances": 15
     }
   }
